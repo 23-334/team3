@@ -12,3 +12,8 @@ body {
     background-color: var(--background-color);
     color: var(--text-color);
 }
+
+/* 見出し */
+h1, h2, h3 {
+    color: var(--main-color);
+}
