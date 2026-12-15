@@ -6,3 +6,9 @@
     --text-color: #1F2937;
     --inverse-text-color: #FFFFFF;
 }
+
+/* サイト全体 */
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
