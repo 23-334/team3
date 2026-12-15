@@ -1,0 +1,8 @@
+/* 共通カラーの定義 */
+:root {
+    --main-color: #1E3A5F;
+    --accent-color: #2563EB;
+    --background-color: #F1F5F9;
+    --text-color: #1F2937;
+    --inverse-text-color: #FFFFFF;
+}
