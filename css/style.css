@@ -1,0 +1,15 @@
+/* ページ全体の文字サイズと行間 */
+body {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* 大見出しの文字サイズ */
+h1 {
+    font-size: 32px;
+}
+
+/* 小見出しの文字サイズ */
+h2 {
+    font-size: 24px;
+}
