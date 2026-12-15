@@ -22,3 +22,9 @@ h1, h2, h3 {
 a {
     color: var(--accent-color);
 }
+
+/* ヘッダー・フッター */
+header, footer {
+    background-color: var(--main-color);
+    color: var(--inverse-text-color);
+}
