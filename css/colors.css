@@ -28,3 +28,9 @@ header, footer {
     background-color: var(--main-color);
     color: var(--inverse-text-color);
 }
+
+/* ヘッダー・フッター内の見出しとリンク */
+header h1, header h2, header h3, header a,
+footer h1, footer h2, footer h3, footer a {
+    color: var(--inverse-text-color);
+}
